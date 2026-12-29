@@ -31,6 +31,10 @@ Type `help` in the server window for all commands, for example `list`, `kick <na
 
 The server forgets shared holes and finds when it is closed.
 
-The source code of the server is not public at the moment.
-
 Unofficial fan project, not affiliated with Nintendo.
+
+Copyright (c) 2026 paulus88. All rights reserved.
+
+- Free to download and use for personal, non-commercial gameplay.
+- Do not reupload or redistribute these files on other websites without permission.
+- The source code is currently closed source.
