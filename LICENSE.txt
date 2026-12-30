@@ -1,0 +1,10 @@
+Copyright (c) 2026 paulus88. All rights reserved.
+
+- Free to download and use for personal, non-commercial gameplay.
+- Videos and streams are allowed, including monetized ones.
+- Do not reupload, redistribute, sell or modify these files without permission. Please link to the official download page instead.
+- The source code is currently closed source.
+- Provided "as is", without any warranty. Use at your own risk and back up your save first.
+- Third-party components remain under their own licenses.
+
+Donkey Kong and all related names and content belong to Nintendo. This is an unofficial fan project, not affiliated with Nintendo.
